@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://silvioalbqrq.github.io/reducao-beneficios-lc224/sitemap.xml
