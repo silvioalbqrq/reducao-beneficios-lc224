@@ -3,37 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F6F1E5">
+<link rel="canonical" href="https://silvioalbqrq.github.io/reducao-beneficios-lc224/">
 <title>Calculadora LC 224/2025 — Redução de Benefícios Tributários</title>
-    <meta name="description" content="Calculadora completa para análise de redução de benefícios tributários conforme a LC 224/2025. Ferramenta essencial para profissionais fiscais e contábeis.">
-    <meta name="keywords" content="LC 224/2025, benefícios tributários, redução tributária, calculadora fiscal, contabilidade, direito tributário, Brasil">
+    <meta name="description" content="Calculadora do corte linear de benefícios tributários: LC 224/2025 com redação da LC 239/2026 — 20% a partir de 2027. Para profissionais fiscais e contábeis.">
+    <meta name="keywords" content="LC 224/2025, LC 239/2026, corte de 20%, benefícios tributários, redução tributária, calculadora fiscal, contabilidade, direito tributário, Brasil">
     <meta name="author" content="silvioalbqrq">
     <meta property="og:title" content="Calculadora LC 224/2025 — Redução de Benefícios Tributários">
-    <meta property="og:description" content="Ferramenta para cálculo e análise da redução de benefícios tributários baseada na Lei Complementar 224/2025.">
+    <meta property="og:description" content="Ferramenta para cálculo e análise da redução de benefícios tributários baseada na LC 224/2025, com corte de 20% da LC 239/2026 a partir de 2027.">
     <meta property="og:url" content="https://silvioalbqrq.github.io/reducao-beneficios-lc224/">
     <meta property="og:type" content="website">
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="googleb2b8ccba8ee0cf66" />
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0a0a0f;
-    --surface: #111118;
-    --surface2: #18181f;
-    --surface3: #1f1f28;
-    --border: rgba(255,255,255,0.07);
-    --border2: rgba(255,255,255,0.12);
-    --text: #e8e8f0;
-    --muted: #7070a0;
-    --faint: #3a3a55;
-    --accent: #c8ff00;
-    --accent2: #ff6b35;
-    --accent3: #7c6fff;
-    --danger: #ff4d6d;
-    --safe: #00d68f;
-    --warn: #ffd166;
-    --font-head: 'Syne', sans-serif;
-    --font-body: 'DM Sans', sans-serif;
-    --font-mono: 'DM Mono', monospace;
+    --bg: #F6F1E5;
+    --surface: #FFFFFF;
+    --surface2: #FFFDF5;
+    --surface3: #F1EAD8;
+    --border: #D7CDB5;
+    --border2: #B9AC8F;
+    --text: #17211B;
+    --muted: #5F6A60;
+    --faint: #5F6A60;
+    --accent: #123D2C;
+    --accent2: #9B2D23;
+    --accent3: #1E5C42;
+    --danger: #9B2D23;
+    --safe: #1E5C42;
+    --warn: #9B2D23;
+    --font-head: 'Fraunces', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'Inter', system-ui, sans-serif;
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -42,17 +46,11 @@
     color: var(--text);
     font-family: var(--font-body);
     font-size: 15px;
-    line-height: 1.65;
+    line-height: 1.55;
+    font-variant-numeric: tabular-nums;
     min-height: 100vh;
   }
 
-  /* noise overlay */
-  body::before {
-    content: '';
-    position: fixed; inset: 0; pointer-events: none; z-index: 0;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
-    opacity: 0.4;
-  }
 
   .page { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: 0 24px 80px; }
 
@@ -71,7 +69,7 @@
     color: var(--accent);
     border: 1px solid var(--accent);
     padding: 3px 10px;
-    border-radius: 2px;
+    border-radius: 999px;
     margin-bottom: 20px;
     opacity: 0.9;
   }
@@ -81,7 +79,7 @@
     font-weight: 800;
     line-height: 1.1;
     letter-spacing: -0.02em;
-    color: #fff;
+    color: var(--text);
     margin-bottom: 16px;
   }
   h1 span { color: var(--accent); }
@@ -101,7 +99,7 @@
     color: var(--muted);
     border: 1px solid var(--faint);
     padding: 4px 10px;
-    border-radius: 2px;
+    border-radius: 999px;
   }
 
   /* ── ARTICLE (texto explicativo) ── */
@@ -115,7 +113,7 @@
     color: var(--accent);
     margin-bottom: 32px;
   }
-  .article-grid {
+  .article-grid { border-radius: 16px; overflow: hidden;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 1px;
@@ -138,7 +136,7 @@
     font-family: var(--font-head);
     font-size: 15px;
     font-weight: 700;
-    color: #fff;
+    color: var(--text);
     margin-bottom: 8px;
   }
   .art-card p {
@@ -150,14 +148,15 @@
     margin-top: 12px;
     padding: 8px 12px;
     background: var(--surface3);
-    border-left: 2px solid var(--accent3);
+    border-left: 4px solid var(--accent2);
+    border-radius: 0 12px 12px 0;
     font-family: var(--font-mono);
     font-size: 12px;
     color: var(--text);
   }
 
   /* ── EXCEÇÕES ── */
-  .excecoes {
+  .excecoes { border-radius: 16px;
     margin-bottom: 64px;
     padding: 32px;
     border: 1px solid var(--border);
@@ -195,7 +194,7 @@
     color: var(--accent);
     margin-bottom: 32px;
   }
-  .calc-layout {
+  .calc-layout { border-radius: 16px; overflow: hidden;
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 1px;
@@ -205,6 +204,8 @@
   }
   .calc-nav { background: var(--surface); }
   .calc-nav-item {
+    background: none; border: none; border-bottom: 1px solid var(--border);
+    width: 100%; text-align: left; font: inherit; color: inherit;
     padding: 16px 20px;
     border-bottom: 1px solid var(--border);
     cursor: pointer;
@@ -247,7 +248,7 @@
     font-family: var(--font-head);
     font-size: 20px;
     font-weight: 700;
-    color: #fff;
+    color: var(--text);
     margin-bottom: 6px;
   }
   .panel-header p {
@@ -256,12 +257,13 @@
     line-height: 1.6;
     max-width: 560px;
   }
-  .formula-box {
+  .formula-box { border-radius: 0 12px 12px 0;
     display: inline-block;
     margin-top: 10px;
     padding: 6px 14px;
     background: var(--surface3);
-    border-left: 2px solid var(--accent3);
+    border-left: 4px solid var(--accent2);
+    border-radius: 0 12px 12px 0;
     font-family: var(--font-mono);
     font-size: 12px;
     color: var(--accent3);
@@ -291,12 +293,14 @@
     transition: border-color 0.15s;
     appearance: none;
     -webkit-appearance: none;
-    border-radius: 0;
+    border-radius: 12px;
   }
   .field input:focus, .field select:focus { border-color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 
   /* results */
-  .results {
+  .results { border-radius: 12px;
     background: var(--surface2);
     border: 1px solid var(--border);
     padding: 0;
@@ -324,7 +328,7 @@
   .result-row:last-child { border-bottom: none; }
   .result-row .r-label { color: var(--muted); }
   .result-row .r-val { font-family: var(--font-mono); font-size: 13px; color: var(--text); }
-  .result-row.highlight { background: rgba(200,255,0,0.04); }
+  .result-row.highlight { background: rgba(18,61,44,0.06); }
   .result-row.highlight .r-label { color: var(--text); font-weight: 500; }
   .result-row.sep { height: 1px; padding: 0; background: var(--border2); }
 
@@ -335,17 +339,17 @@
     padding: 4px 10px;
     font-weight: 500;
   }
-  .impact-badge.up { background: rgba(255,77,109,0.15); color: var(--danger); border: 1px solid rgba(255,77,109,0.3); }
-  .impact-badge.zero { background: rgba(0,214,143,0.1); color: var(--safe); border: 1px solid rgba(0,214,143,0.2); }
+  .impact-badge.up { background: rgba(155,45,35,0.12); color: var(--danger); border: 1px solid rgba(155,45,35,0.35); }
+  .impact-badge.zero { background: rgba(30,92,66,0.12); color: var(--safe); border: 1px solid rgba(30,92,66,0.3); }
 
   /* ── RESPONSIVE ── */
   @media (max-width: 680px) {
-    .calc-layout { grid-template-columns: 1fr; }
+    .calc-layout { border-radius: 16px; overflow: hidden; grid-template-columns: 1fr; }
     .calc-nav { display: flex; flex-wrap: wrap; overflow-x: auto; }
     .calc-nav-item { border-bottom: none; border-right: 1px solid var(--border); flex: 0 0 auto; }
     .calc-nav-item.active::after { bottom: 0; top: auto; left: 0; right: 0; width: auto; height: 2px; }
     .calc-body { padding: 24px 16px; }
-    .article-grid { grid-template-columns: 1fr; }
+    .article-grid { border-radius: 16px; overflow: hidden; grid-template-columns: 1fr; }
   }
 
   /* ── FOOTER ── */
@@ -367,11 +371,11 @@
   <header>
     <div class="header-tag">Ferramenta Fiscal</div>
     <h1>Redução de<br>Benefícios Tributários<br><span>LC 224/2025</span></h1>
-    <p class="header-sub">Calculadora interativa para os sete mecanismos de corte linear previstos no art. 4º, §4º da Lei Complementar nº 224, de 26 de dezembro de 2025.</p>
+    <p class="header-sub">Calculadora interativa para os sete mecanismos de corte linear previstos no art. 4º, §4º da Lei Complementar nº 224/2025, com redação da LC nº 239, de 24 de novembro de 2026.</p>
     <div class="header-meta">
-      <span class="meta-chip">Vigência: 1º jan 2026</span>
-      <span class="meta-chip">Tributos c/ anterioridade: abr 2026</span>
-      <span class="meta-chip">Corte linear de 10%</span>
+      <span class="meta-chip">LC 224/2025: corte de 10% até 2026</span>
+      <span class="meta-chip">LC 239/2026: 20% — IRPJ/II a partir de 1º jan 2027</span>
+      <span class="meta-chip">20% — demais tributos (noventena) a partir de 1º mar 2027</span>
     </div>
   </header>
 
@@ -382,44 +386,44 @@
       <div class="art-card">
         <div class="art-card-num">Inciso I</div>
         <h3>Isenção e alíquota zero</h3>
-        <p>O produto ou operação deixa de ser isento. Passa a incidir 10% da alíquota do sistema padrão de tributação.</p>
-        <div class="formula">nova alíq = 10% × alíq_padrão</div>
+        <p>O produto ou operação deixa de ser isento. Passa a incidir 20% da alíquota do sistema padrão de tributação.</p>
+        <div class="formula">nova alíq = 20% × alíq_padrão</div>
       </div>
       <div class="art-card">
         <div class="art-card-num">Inciso II</div>
         <h3>Alíquota reduzida</h3>
-        <p>A nova alíquota resulta de uma média ponderada: 90% da alíquota reduzida atual mais 10% da alíquota padrão.</p>
-        <div class="formula">nova = 0,9 × alíq_red + 0,1 × alíq_pad</div>
+        <p>A nova alíquota resulta de uma média ponderada: 80% da alíquota reduzida atual mais 20% da alíquota padrão.</p>
+        <div class="formula">nova = 0,8 × alíq_red + 0,2 × alíq_pad</div>
       </div>
       <div class="art-card">
         <div class="art-card-num">Inciso III</div>
         <h3>Redução de base de cálculo</h3>
-        <p>Mantém-se 90% da redução de base prevista no benefício. Os 10% restantes são extintos, elevando a base tributável.</p>
-        <div class="formula">nova redução = 90% × redução_original</div>
+        <p>Mantém-se 80% da redução de base prevista no benefício. Os 20% restantes são extintos, elevando a base tributável.</p>
+        <div class="formula">nova redução = 80% × redução_original</div>
       </div>
       <div class="art-card">
         <div class="art-card-num">Inciso IV</div>
         <h3>Crédito presumido ou fictício</h3>
-        <p>O crédito financeiro ou tributário fica limitado a 90% do valor original. Os 10% não aproveitados são cancelados definitivamente.</p>
-        <div class="formula">crédito aproveitável = 90% × crédito_original</div>
+        <p>O crédito financeiro ou tributário fica limitado a 80% do valor original. Os 20% não aproveitados são cancelados definitivamente.</p>
+        <div class="formula">crédito aproveitável = 80% × crédito_original</div>
       </div>
       <div class="art-card">
         <div class="art-card-num">Inciso V</div>
         <h3>Redução de tributo devido</h3>
-        <p>O benefício que reduz o valor do tributo já apurado fica limitado a 90% da redução prevista na legislação específica.</p>
-        <div class="formula">nova redução = 90% × redução_original</div>
+        <p>O benefício que reduz o valor do tributo já apurado fica limitado a 80% da redução prevista na legislação específica.</p>
+        <div class="formula">nova redução = 80% × redução_original</div>
       </div>
       <div class="art-card">
         <div class="art-card-num">Inciso VI</div>
         <h3>Regimes sobre receita bruta</h3>
-        <p>Regimes em que o tributo é cobrado como porcentagem da receita bruta (ex: CPRB) têm a alíquota elevada em 10% de seu valor.</p>
-        <div class="formula">nova alíq = alíq_atual × 1,10</div>
+        <p>Regimes em que o tributo é cobrado como porcentagem da receita bruta (ex: CPRB) têm a alíquota elevada em 20% de seu valor.</p>
+        <div class="formula">nova alíq = alíq_atual × 1,20</div>
       </div>
       <div class="art-card">
         <div class="art-card-num">Inciso VII + §5º</div>
         <h3>Base de cálculo presumida</h3>
-        <p>Os percentuais de presunção sobem 10%, mas no lucro presumido somente sobre a parcela da receita que exceder R$ 5 milhões/ano.</p>
-        <div class="formula">novo % = % × 1,10 (acima de R$ 5M)</div>
+        <p>Os percentuais de presunção sobem 20%, mas no lucro presumido somente sobre a parcela da receita que exceder R$ 5 milhões/ano.</p>
+        <div class="formula">novo % = % × 1,20 (acima de R$ 5M)</div>
       </div>
     </div>
   </section>
@@ -441,6 +445,7 @@
       <div class="exc-item">Compensação fiscal por horário gratuito eleitoral</div>
       <div class="exc-item">Contribuição Previdenciária sobre Receita Bruta (CPRB)</div>
       <div class="exc-item">TI, Comunicação e Semicondutores (política industrial)</div>
+      <div class="exc-item">Veículos para pessoas com deficiência ou TEA (LC 239/2026)</div>
     </div>
   </section>
 
@@ -449,50 +454,50 @@
     <h2>Calculadora interativa — simule o impacto</h2>
     <div class="calc-layout">
       <!-- NAV -->
-      <nav class="calc-nav">
-        <div class="calc-nav-item active" onclick="showTab('i1')">
+      <nav class="calc-nav" role="tablist" aria-label="Mecanismos do art. 4º, §4º">
+        <button type="button" role="tab" aria-selected="true" aria-controls="tab-i1" class="calc-nav-item active" onclick="showTab('i1')">
           <div class="nav-inc">Inciso I</div>
           <div class="nav-label">Isenção / alíquota zero</div>
-        </div>
-        <div class="calc-nav-item" onclick="showTab('i2')">
+        </button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="tab-i2" class="calc-nav-item" onclick="showTab('i2')">
           <div class="nav-inc">Inciso II</div>
           <div class="nav-label">Alíquota reduzida</div>
-        </div>
-        <div class="calc-nav-item" onclick="showTab('i3')">
+        </button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="tab-i3" class="calc-nav-item" onclick="showTab('i3')">
           <div class="nav-inc">Inciso III</div>
           <div class="nav-label">Redução de base</div>
-        </div>
-        <div class="calc-nav-item" onclick="showTab('i4')">
+        </button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="tab-i4" class="calc-nav-item" onclick="showTab('i4')">
           <div class="nav-inc">Inciso IV</div>
           <div class="nav-label">Crédito presumido</div>
-        </div>
-        <div class="calc-nav-item" onclick="showTab('i5')">
+        </button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="tab-i5" class="calc-nav-item" onclick="showTab('i5')">
           <div class="nav-inc">Inciso V</div>
           <div class="nav-label">Redução de tributo</div>
-        </div>
-        <div class="calc-nav-item" onclick="showTab('i6')">
+        </button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="tab-i6" class="calc-nav-item" onclick="showTab('i6')">
           <div class="nav-inc">Inciso VI</div>
           <div class="nav-label">% Receita bruta</div>
-        </div>
-        <div class="calc-nav-item" onclick="showTab('i7')">
+        </button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="tab-i7" class="calc-nav-item" onclick="showTab('i7')">
           <div class="nav-inc">Inciso VII + §5º</div>
           <div class="nav-label">Lucro presumido</div>
-        </div>
+        </button>
       </nav>
 
       <!-- PANELS -->
       <div class="calc-body">
 
         <!-- I -->
-        <div class="panel active" id="tab-i1">
+        <div class="panel active" role="tabpanel" id="tab-i1">
           <div class="panel-header">
             <h3>Isenção e alíquota zero</h3>
-            <p>O benefício deixa de existir parcialmente: passa a incidir 10% da alíquota do sistema padrão de tributação. O §6º do art. 4º proíbe que essa nova alíquota seja alterada por decreto do Poder Executivo.</p>
-            <div class="formula-box">nova alíquota = 10% × alíquota_padrão</div>
+            <p>O benefício deixa de existir parcialmente: passa a incidir 20% da alíquota do sistema padrão de tributação (LC 239/2026; era 10% na LC 224/2025 até 2026). O §6º do art. 4º proíbe que essa nova alíquota seja alterada por decreto do Poder Executivo.</p>
+            <div class="formula-box">nova alíquota = 20% × alíquota_padrão</div>
           </div>
           <div class="inputs-grid">
             <div class="field">
-              <label>Tributo</label>
+              <label for="i1-trib">Tributo</label>
               <select id="i1-trib" onchange="calcI1()">
                 <option value="0.65,3">PIS/Cofins cumulativo</option>
                 <option value="1.65,7.6">PIS/Cofins não cumulativo</option>
@@ -503,112 +508,111 @@
               </select>
             </div>
             <div class="field">
-              <label>Base de cálculo (R$)</label>
-              <input type="number" id="i1-base" value="1000000" oninput="calcI1()">
+              <label for="i1-base">Base de cálculo (R$)</label><input type="number" min="0" inputmode="decimal" id="i1-base" value="1000000" oninput="calcI1()">
             </div>
           </div>
           <div class="results">
             <div class="result-header">Resultado da simulação</div>
-            <div class="result-rows" id="i1-result"></div>
+            <div class="result-rows" id="i1-result" aria-live="polite"></div>
           </div>
         </div>
 
         <!-- II -->
-        <div class="panel" id="tab-i2">
+        <div class="panel" role="tabpanel" id="tab-i2">
           <div class="panel-header">
             <h3>Alíquota reduzida</h3>
-            <p>A nova alíquota é calculada como média ponderada: 90% da alíquota reduzida atual + 10% da alíquota padrão. Quanto mais próxima do padrão for a alíquota reduzida, menor o impacto.</p>
-            <div class="formula-box">nova = 0,9 × alíq_red + 0,1 × alíq_padrão</div>
+            <p>A nova alíquota é calculada como média ponderada: 80% da alíquota reduzida atual + 20% da alíquota padrão. Quanto mais próxima do padrão for a alíquota reduzida, menor o impacto.</p>
+            <div class="formula-box">nova = 0,8 × alíq_red + 0,2 × alíq_padrão</div>
           </div>
           <div class="inputs-grid">
-            <div class="field"><label>Alíquota padrão (%)</label><input type="number" id="i2-pad" value="7.6" step="0.01" oninput="calcI2()"></div>
-            <div class="field"><label>Alíquota reduzida atual (%)</label><input type="number" id="i2-red" value="3" step="0.01" oninput="calcI2()"></div>
-            <div class="field"><label>Base de cálculo (R$)</label><input type="number" id="i2-base" value="1000000" oninput="calcI2()"></div>
+            <div class="field"><label for="i2-pad">Alíquota padrão (%)</label><input type="number" min="0" inputmode="decimal" id="i2-pad" value="7.6" step="0.01" oninput="calcI2()"></div>
+            <div class="field"><label for="i2-red">Alíquota reduzida atual (%)</label><input type="number" min="0" inputmode="decimal" id="i2-red" value="3" step="0.01" oninput="calcI2()"></div>
+            <div class="field"><label for="i2-base">Base de cálculo (R$)</label><input type="number" min="0" inputmode="decimal" id="i2-base" value="1000000" oninput="calcI2()"></div>
           </div>
           <div class="results">
             <div class="result-header">Resultado da simulação</div>
-            <div class="result-rows" id="i2-result"></div>
+            <div class="result-rows" id="i2-result" aria-live="polite"></div>
           </div>
         </div>
 
         <!-- III -->
-        <div class="panel" id="tab-i3">
+        <div class="panel" role="tabpanel" id="tab-i3">
           <div class="panel-header">
             <h3>Redução de base de cálculo</h3>
-            <p>A redução de base prevista no benefício fica limitada a 90% do seu valor original. Os 10% restantes são extintos, aumentando a base sobre a qual incide o tributo.</p>
-            <div class="formula-box">nova redução = 90% × redução_original</div>
+            <p>A redução de base prevista no benefício fica limitada a 80% do seu valor original. Os 20% restantes são extintos, aumentando a base sobre a qual incide o tributo.</p>
+            <div class="formula-box">nova redução = 80% × redução_original</div>
           </div>
           <div class="inputs-grid">
-            <div class="field"><label>Alíquota do tributo (%)</label><input type="number" id="i3-aliq" value="15" step="0.01" oninput="calcI3()"></div>
-            <div class="field"><label>Base sem benefício (R$)</label><input type="number" id="i3-base" value="1000000" oninput="calcI3()"></div>
-            <div class="field"><label>Redução de base prevista (R$)</label><input type="number" id="i3-red" value="300000" oninput="calcI3()"></div>
+            <div class="field"><label for="i3-aliq">Alíquota do tributo (%)</label><input type="number" min="0" inputmode="decimal" id="i3-aliq" value="15" step="0.01" oninput="calcI3()"></div>
+            <div class="field"><label for="i3-base">Base sem benefício (R$)</label><input type="number" min="0" inputmode="decimal" id="i3-base" value="1000000" oninput="calcI3()"></div>
+            <div class="field"><label for="i3-red">Redução de base prevista (R$)</label><input type="number" min="0" inputmode="decimal" id="i3-red" value="300000" oninput="calcI3()"></div>
           </div>
           <div class="results">
             <div class="result-header">Resultado da simulação</div>
-            <div class="result-rows" id="i3-result"></div>
+            <div class="result-rows" id="i3-result" aria-live="polite"></div>
           </div>
         </div>
 
         <!-- IV -->
-        <div class="panel" id="tab-i4">
+        <div class="panel" role="tabpanel" id="tab-i4">
           <div class="panel-header">
             <h3>Crédito presumido ou fictício</h3>
-            <p>O aproveitamento do crédito financeiro ou tributário fica limitado a 90% do valor original. Os 10% restantes são definitivamente cancelados — não há recuperação em períodos posteriores.</p>
-            <div class="formula-box">crédito aproveitável = 90% × crédito_original</div>
+            <p>O aproveitamento do crédito financeiro ou tributário fica limitado a 80% do valor original. Os 20% restantes são definitivamente cancelados — não há recuperação em períodos posteriores.</p>
+            <div class="formula-box">crédito aproveitável = 80% × crédito_original</div>
           </div>
           <div class="inputs-grid">
-            <div class="field"><label>Valor do crédito presumido (R$)</label><input type="number" id="i4-cred" value="100000" oninput="calcI4()"></div>
+            <div class="field"><label for="i4-cred">Valor do crédito presumido (R$)</label><input type="number" min="0" inputmode="decimal" id="i4-cred" value="100000" oninput="calcI4()"></div>
           </div>
           <div class="results">
             <div class="result-header">Resultado da simulação</div>
-            <div class="result-rows" id="i4-result"></div>
+            <div class="result-rows" id="i4-result" aria-live="polite"></div>
           </div>
         </div>
 
         <!-- V -->
-        <div class="panel" id="tab-i5">
+        <div class="panel" role="tabpanel" id="tab-i5">
           <div class="panel-header">
             <h3>Redução de tributo devido</h3>
-            <p>O benefício que reduz o tributo já apurado fica limitado a 90% da redução prevista na legislação específica. Os 10% remanescentes passam a ser devidos.</p>
-            <div class="formula-box">nova redução = 90% × redução_original</div>
+            <p>O benefício que reduz o tributo já apurado fica limitado a 80% da redução prevista na legislação específica. Os 20% remanescentes passam a ser devidos.</p>
+            <div class="formula-box">nova redução = 80% × redução_original</div>
           </div>
           <div class="inputs-grid">
-            <div class="field"><label>Tributo apurado antes da redução (R$)</label><input type="number" id="i5-trib" value="500000" oninput="calcI5()"></div>
-            <div class="field"><label>Redução prevista no benefício (R$)</label><input type="number" id="i5-red" value="100000" oninput="calcI5()"></div>
+            <div class="field"><label for="i5-trib">Tributo apurado antes da redução (R$)</label><input type="number" min="0" inputmode="decimal" id="i5-trib" value="500000" oninput="calcI5()"></div>
+            <div class="field"><label for="i5-red">Redução prevista no benefício (R$)</label><input type="number" min="0" inputmode="decimal" id="i5-red" value="100000" oninput="calcI5()"></div>
           </div>
           <div class="results">
             <div class="result-header">Resultado da simulação</div>
-            <div class="result-rows" id="i5-result"></div>
+            <div class="result-rows" id="i5-result" aria-live="polite"></div>
           </div>
         </div>
 
         <!-- VI -->
-        <div class="panel" id="tab-i6">
+        <div class="panel" role="tabpanel" id="tab-i6">
           <div class="panel-header">
             <h3>Regimes sobre receita bruta</h3>
-            <p>Regimes em que o tributo é cobrado como percentual fixo da receita bruta (ex: CPRB — art. 7º a 10 da Lei 12.546/2011 está excluído; verifique cada regime) têm a alíquota elevada em 10% de seu próprio valor.</p>
-            <div class="formula-box">nova alíquota = alíq_atual × 1,10</div>
+            <p>Regimes em que o tributo é cobrado como percentual fixo da receita bruta (ex: CPRB — art. 7º a 10 da Lei 12.546/2011 está excluído; verifique cada regime) têm a alíquota elevada em 20% de seu próprio valor.</p>
+            <div class="formula-box">nova alíquota = alíq_atual × 1,20</div>
           </div>
           <div class="inputs-grid">
-            <div class="field"><label>Alíquota atual sobre receita (%)</label><input type="number" id="i6-aliq" value="6" step="0.01" oninput="calcI6()"></div>
-            <div class="field"><label>Receita bruta (R$)</label><input type="number" id="i6-rec" value="1000000" oninput="calcI6()"></div>
+            <div class="field"><label for="i6-aliq">Alíquota atual sobre receita (%)</label><input type="number" min="0" inputmode="decimal" id="i6-aliq" value="6" step="0.01" oninput="calcI6()"></div>
+            <div class="field"><label for="i6-rec">Receita bruta (R$)</label><input type="number" min="0" inputmode="decimal" id="i6-rec" value="1000000" oninput="calcI6()"></div>
           </div>
           <div class="results">
             <div class="result-header">Resultado da simulação</div>
-            <div class="result-rows" id="i6-result"></div>
+            <div class="result-rows" id="i6-result" aria-live="polite"></div>
           </div>
         </div>
 
         <!-- VII -->
-        <div class="panel" id="tab-i7">
+        <div class="panel" role="tabpanel" id="tab-i7">
           <div class="panel-header">
             <h3>Lucro presumido — §5º</h3>
-            <p>O percentual de presunção sobe 10%, mas somente sobre a parcela da receita bruta anual que exceder R$ 5 milhões. O excedente é proporcionado ao período de apuração e distribuído entre atividades.</p>
-            <div class="formula-box">novo % = % × 1,10 — apenas sobre receita &gt; R$ 5M/ano</div>
+            <p>O percentual de presunção sobe 20%, mas somente sobre a parcela da receita bruta anual que exceder R$ 5 milhões. O excedente é proporcionado ao período de apuração e distribuído entre atividades.</p>
+            <div class="formula-box">novo % = % × 1,20 — apenas sobre receita &gt; R$ 5M/ano</div>
           </div>
           <div class="inputs-grid">
             <div class="field">
-              <label>Atividade</label>
+              <label for="i7-atv">Atividade</label>
               <select id="i7-atv" onchange="calcI7()">
                 <option value="8">Comércio e indústria geral (8%)</option>
                 <option value="16">Transporte de cargas (16%)</option>
@@ -616,12 +620,12 @@
                 <option value="1.6">Revenda de combustíveis (1,6%)</option>
               </select>
             </div>
-            <div class="field"><label>Receita bruta anual (R$)</label><input type="number" id="i7-rec" value="8000000" oninput="calcI7()"></div>
-            <div class="field"><label>Alíquota IRPJ (%)</label><input type="number" id="i7-aliq" value="15" step="0.01" oninput="calcI7()"></div>
+            <div class="field"><label for="i7-rec">Receita bruta anual (R$)</label><input type="number" min="0" inputmode="decimal" id="i7-rec" value="8000000" oninput="calcI7()"></div>
+            <div class="field"><label for="i7-aliq">Alíquota IRPJ — sem CSLL (%)</label><input type="number" min="0" inputmode="decimal" id="i7-aliq" value="15" step="0.01" oninput="calcI7()"></div>
           </div>
           <div class="results">
             <div class="result-header">Resultado da simulação</div>
-            <div class="result-rows" id="i7-result"></div>
+            <div class="result-rows" id="i7-result" aria-live="polite"></div>
           </div>
         </div>
 
@@ -630,12 +634,15 @@
   </section>
 
   <footer>
-    <p>Lei Complementar nº 224, de 26 de dezembro de 2025.<br>Publicada no DOU em 26/12/2025. Efeitos gerais a partir de 1º jan 2026.</p>
+    <p>Lei Complementar nº 224, de 26 de dezembro de 2025, com redação da LC nº 239, de 24 de novembro de 2026 (corte de 20%: efeitos a partir de 1º jan 2027 — IRPJ/Imposto de Importação — e de 1º mar 2027 para os tributos sujeitos à noventena).</p>
     <p style="text-align:right">Esta ferramenta tem caráter informativo.<br>Consulte seu assessor tributário.</p>
   </footer>
 </div>
 
 <script>
+  const CORTE = 0.20; // LC 239/2026 (era 0.10 na LC 224/2025)
+  const MANTEM = 1 - CORTE;
+  const num = id => Math.max(0, +document.getElementById(id).value || 0);
   function fmt(v) {
     return 'R$ ' + v.toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2});
   }
@@ -652,25 +659,25 @@
     const d = depois - antes;
     const p = antes > 0 ? ((d/antes)*100) : 0;
     const badge = d > 0
-      ? `<span class="impact-badge up">▲ ${fmt(d)} &nbsp;(+${p.toFixed(2)}%)</span>`
+      ? `<span class="impact-badge up">▲ ${fmt(d)}${antes > 0 ? ` &nbsp;(+${p.toFixed(2)}%)` : ''}</span>`
       : `<span class="impact-badge zero">Sem acréscimo</span>`;
     return `<div class="result-row highlight"><span class="r-label">Acréscimo de carga tributária</span>${badge}</div>`;
   }
 
   function calcI1() {
     const sel = document.getElementById('i1-trib').value;
-    const base = +document.getElementById('i1-base').value || 0;
+    const base = num('i1-base');
     const parts = sel.replace('i','').split(',');
     const pis = +parts[0], cof = +parts[1];
     let html = '';
     if (cof > 0) {
-      const pisDepois = base * (pis*0.10/100);
-      const cofDepois = base * (cof*0.10/100);
+      const pisDepois = base * (pis*CORTE/100);
+      const cofDepois = base * (cof*CORTE/100);
       const total = pisDepois + cofDepois;
       html += row('Alíquota PIS padrão', pct(pis));
       html += row('Alíquota Cofins padrão', pct(cof));
-      html += row('Nova alíquota PIS (10% do padrão)', pct(pis*0.10));
-      html += row('Nova alíquota Cofins (10% do padrão)', pct(cof*0.10));
+      html += row('Nova alíquota PIS (20% do padrão)', pct(pis*CORTE));
+      html += row('Nova alíquota Cofins (20% do padrão)', pct(cof*CORTE));
       html += sepRow();
       html += row('Tributo antes (isento)', fmt(0));
       html += row('PIS devido agora', fmt(pisDepois));
@@ -678,10 +685,10 @@
       html += row('Total PIS+Cofins', fmt(total), 'highlight');
       html += diffRow(0, total);
     } else {
-      const novaAliq = pis * 0.10;
+      const novaAliq = pis * CORTE;
       const tribDepois = base * (novaAliq/100);
       html += row('Alíquota padrão', pct(pis));
-      html += row('Nova alíquota (10% do padrão)', pct(novaAliq));
+      html += row('Nova alíquota (20% do padrão)', pct(novaAliq));
       html += sepRow();
       html += row('Tributo antes (isento)', fmt(0));
       html += row('Tributo devido agora', fmt(tribDepois), 'highlight');
@@ -691,10 +698,10 @@
   }
 
   function calcI2() {
-    const pad = +document.getElementById('i2-pad').value || 0;
-    const red = +document.getElementById('i2-red').value || 0;
-    const base = +document.getElementById('i2-base').value || 0;
-    const novaAliq = 0.9*red + 0.1*pad;
+    const pad = num('i2-pad');
+    const red = num('i2-red');
+    const base = num('i2-base');
+    const novaAliq = MANTEM*red + CORTE*pad;
     const antes = base*(red/100);
     const depois = base*(novaAliq/100);
     let html = '';
@@ -709,18 +716,18 @@
   }
 
   function calcI3() {
-    const aliq = +document.getElementById('i3-aliq').value || 0;
-    const base = +document.getElementById('i3-base').value || 0;
-    const red = +document.getElementById('i3-red').value || 0;
-    const novaRed = red * 0.9;
-    const baseAntes = base - red;
-    const baseDepois = base - novaRed;
+    const aliq = num('i3-aliq');
+    const base = num('i3-base');
+    const red = num('i3-red');
+    const novaRed = red * MANTEM;
+    const baseAntes = Math.max(0, base - red);
+    const baseDepois = Math.max(0, base - novaRed);
     const tribAntes = baseAntes * (aliq/100);
     const tribDepois = baseDepois * (aliq/100);
     let html = '';
     html += row('Redução de base original', fmt(red));
-    html += row('Redução mantida (90%)', fmt(novaRed));
-    html += row('Redução extinta (10%)', fmt(red*0.1));
+    html += row('Redução mantida (80%)', fmt(novaRed));
+    html += row('Redução extinta (20%)', fmt(red*CORTE));
     html += sepRow();
     html += row('Base tributável antes', fmt(baseAntes));
     html += row('Base tributável depois', fmt(baseDepois));
@@ -731,13 +738,13 @@
   }
 
   function calcI4() {
-    const cred = +document.getElementById('i4-cred').value || 0;
-    const credNovo = cred * 0.9;
-    const perdido = cred * 0.1;
+    const cred = num('i4-cred');
+    const credNovo = cred * MANTEM;
+    const perdido = cred * CORTE;
     let html = '';
     html += row('Crédito original', fmt(cred));
-    html += row('Crédito aproveitável (90%)', fmt(credNovo));
-    html += row('Crédito cancelado (10%)', fmt(perdido));
+    html += row('Crédito aproveitável (80%)', fmt(credNovo));
+    html += row('Crédito cancelado (20%)', fmt(perdido));
     html += sepRow();
     const badge = `<span class="impact-badge up">▲ ${fmt(perdido)} cancelado</span>`;
     html += `<div class="result-row highlight"><span class="r-label">Custo efetivo adicional</span>${badge}</div>`;
@@ -745,15 +752,15 @@
   }
 
   function calcI5() {
-    const trib = +document.getElementById('i5-trib').value || 0;
-    const red = +document.getElementById('i5-red').value || 0;
-    const novaRed = red * 0.9;
-    const antes = trib - red;
-    const depois = trib - novaRed;
+    const trib = num('i5-trib');
+    const red = num('i5-red');
+    const novaRed = red * MANTEM;
+    const antes = Math.max(0, trib - red);
+    const depois = Math.max(0, trib - novaRed);
     let html = '';
     html += row('Redução de tributo original', fmt(red));
-    html += row('Redução mantida (90%)', fmt(novaRed));
-    html += row('Redução extinta (10%)', fmt(red*0.1));
+    html += row('Redução mantida (80%)', fmt(novaRed));
+    html += row('Redução extinta (20%)', fmt(red*CORTE));
     html += sepRow();
     html += row('Tributo a recolher antes', fmt(antes));
     html += row('Tributo a recolher depois', fmt(depois), 'highlight');
@@ -762,14 +769,14 @@
   }
 
   function calcI6() {
-    const aliq = +document.getElementById('i6-aliq').value || 0;
-    const rec = +document.getElementById('i6-rec').value || 0;
-    const novaAliq = aliq * 1.10;
+    const aliq = num('i6-aliq');
+    const rec = num('i6-rec');
+    const novaAliq = aliq * (1 + CORTE);
     const antes = rec*(aliq/100);
     const depois = rec*(novaAliq/100);
     let html = '';
     html += row('Alíquota atual sobre receita', pct(aliq));
-    html += row('Nova alíquota (+10% do valor)', pct(novaAliq));
+    html += row('Nova alíquota (+20% do valor)', pct(novaAliq));
     html += sepRow();
     html += row('Tributo antes', fmt(antes));
     html += row('Tributo depois', fmt(depois), 'highlight');
@@ -778,11 +785,11 @@
   }
 
   function calcI7() {
-    const pres = +document.getElementById('i7-atv').value || 0;
-    const rec = +document.getElementById('i7-rec').value || 0;
-    const aliq = +document.getElementById('i7-aliq').value || 0;
+    const pres = num('i7-atv');
+    const rec = num('i7-rec');
+    const aliq = num('i7-aliq');
     const limite = 5000000;
-    const novaPres = pres * 1.10;
+    const novaPres = pres * (1 + CORTE);
     const recAbaixo = Math.min(rec, limite);
     const recAcima = Math.max(0, rec - limite);
     const lucroAntes = rec * (pres/100);
@@ -797,18 +804,20 @@
     html += sepRow();
     html += row('Lucro presumido antes', fmt(lucroAntes));
     html += row('Lucro presumido depois', fmt(lucroDepois));
-    html += row('IRPJ antes', fmt(tribAntes));
-    html += row('IRPJ depois', fmt(tribDepois), 'highlight');
+    html += row('IRPJ antes (sem CSLL)', fmt(tribAntes));
+    html += row('IRPJ depois (sem CSLL)', fmt(tribDepois), 'highlight');
     html += diffRow(tribAntes, tribDepois);
     document.getElementById('i7-result').innerHTML = html;
   }
 
   function showTab(id) {
     document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-    document.querySelectorAll('.calc-nav-item').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.calc-nav-item').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
     document.getElementById('tab-' + id).classList.add('active');
     const idx = ['i1','i2','i3','i4','i5','i6','i7'].indexOf(id);
-    document.querySelectorAll('.calc-nav-item')[idx].classList.add('active');
+    const tab = document.querySelectorAll('.calc-nav-item')[idx];
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected','true');
   }
 
   // init
